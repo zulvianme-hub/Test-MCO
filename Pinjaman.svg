@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, sans-serif">
+  <rect width="920" height="440" fill="#FFFFFF"/>
+  <text x="460" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">Wireframe Pengajuan Pinjaman &amp; Hasil Keputusan</text>
+
+  <!-- Box 1: Form Pengajuan -->
+  <rect x="30" y="50" width="250" height="360" fill="#F9F9F9" stroke="#333333" stroke-width="1.5"/>
+  <rect x="30" y="50" width="250" height="34" fill="#2B579A"/>
+  <text x="155" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Form Pengajuan Pinjaman</text>
+
+  <text x="48" y="108" font-size="10.5" fill="#333333">Nominal (Maks Rp 12.000.000)</text>
+  <rect x="48" y="114" width="214" height="30" fill="#FFFFFF" stroke="#888888"/>
+  <text x="56" y="133" font-size="12" font-weight="bold" fill="#222222">Rp 12.000.000</text>
+
+  <text x="48" y="168" font-size="10.5" fill="#333333">Tenor (Maks 12 Bulan)</text>
+  <rect x="48" y="176" width="48" height="26" fill="#FFFFFF" stroke="#888888"/>
+  <text x="72" y="193" text-anchor="middle" font-size="10" fill="#333333">3 Bln</text>
+  <rect x="103" y="176" width="48" height="26" fill="#FFFFFF" stroke="#888888"/>
+  <text x="127" y="193" text-anchor="middle" font-size="10" fill="#333333">6 Bln</text>
+  <rect x="158" y="176" width="48" height="26" fill="#FFFFFF" stroke="#888888"/>
+  <text x="182" y="193" text-anchor="middle" font-size="10" fill="#333333">9 Bln</text>
+  <rect x="213" y="176" width="49" height="26" fill="#2B579A"/>
+  <text x="237" y="193" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">12 Bln</text>
+
+  <rect x="48" y="220" width="214" height="84" fill="#FFFFFF" stroke="#888888"/>
+  <text x="58" y="240" font-size="11" font-weight="bold" fill="#222222">Simulasi Cicilan:</text>
+  <text x="58" y="260" font-size="10.5" fill="#333333">Cicilan/bln: Rp 1.240.000</text>
+  <text x="58" y="278" font-size="10.5" fill="#333333">Bunga: 2% / bulan</text>
+  <text x="58" y="295" font-size="10.5" fill="#333333">Total: Rp 14.880.000</text>
+
+  <rect x="48" y="348" width="214" height="36" fill="#2B579A"/>
+  <text x="155" y="370" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Ajukan Pinjaman</text>
+
+  <!-- Box 2: Diterima -->
+  <rect x="335" y="50" width="250" height="360" fill="#F9F9F9" stroke="#333333" stroke-width="1.5"/>
+  <rect x="335" y="50" width="250" height="34" fill="#2E7D32"/>
+  <text x="460" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Status: Diterima</text>
+
+  <circle cx="460" cy="135" r="28" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+  <text x="460" y="142" text-anchor="middle" font-size="18" font-weight="bold" fill="#2E7D32">OK</text>
+
+  <text x="460" y="188" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Pinjaman Disetujui</text>
+  <text x="460" y="208" text-anchor="middle" font-size="10.5" fill="#555555">Kode: LN-202612-0001</text>
+
+  <rect x="353" y="226" width="214" height="75" fill="#E8F5E9" stroke="#81C784"/>
+  <text x="460" y="248" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#1B5E20">Notifikasi Terkirim</text>
+  <text x="460" y="268" text-anchor="middle" font-size="10" fill="#2E7D32">Email: nasabah1@mail.com</text>
+  <text x="460" y="285" text-anchor="middle" font-size="10" fill="#2E7D32">SMS: 081234567890</text>
+
+  <rect x="353" y="348" width="214" height="36" fill="#2B579A"/>
+  <text x="460" y="370" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Kembali ke Beranda</text>
+
+  <!-- Box 3: Ditolak -->
+  <rect x="640" y="50" width="250" height="360" fill="#F9F9F9" stroke="#333333" stroke-width="1.5"/>
+  <rect x="640" y="50" width="250" height="34" fill="#C62828"/>
+  <text x="765" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Status: Ditolak</text>
+
+  <circle cx="765" cy="135" r="28" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+  <text x="765" y="142" text-anchor="middle" font-size="18" font-weight="bold" fill="#C62828">X</text>
+
+  <text x="765" y="188" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Pengajuan Ditolak</text>
+  <text x="765" y="208" text-anchor="middle" font-size="10.5" fill="#555555">Kode: LN-202612-0002</text>
+
+  <rect x="658" y="226" width="214" height="75" fill="#FFEBEE" stroke="#E57373"/>
+  <text x="765" y="248" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#B71C1C">Alasan Penolakan:</text>
+  <text x="765" y="268" text-anchor="middle" font-size="10" fill="#C62828">Belum memenuhi kriteria</text>
+  <text x="765" y="285" text-anchor="middle" font-size="10" fill="#C62828">kelayakan kredit saat ini.</text>
+
+  <rect x="658" y="348" width="214" height="36" fill="#555555"/>
+  <text x="765" y="370" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Kembali ke Beranda</text>
+</svg>

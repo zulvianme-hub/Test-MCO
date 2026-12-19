@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Arial, sans-serif">
+  <rect width="960" height="520" fill="#FFFFFF"/>
+  <text x="480" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">Wireframe Dashboard Bank / Pemberi Pinjaman (Web)</text>
+
+  <!-- Main Frame -->
+  <rect x="20" y="42" width="920" height="456" fill="#F9F9F9" stroke="#333333" stroke-width="1.5"/>
+
+  <!-- Sidebar -->
+  <rect x="20" y="42" width="160" height="456" fill="#1E293B"/>
+  <text x="35" y="72" font-size="14" font-weight="bold" fill="#FFFFFF">PT. XYZ Bank</text>
+  <rect x="30" y="95" width="140" height="30" fill="#2B579A"/>
+  <text x="40" y="114" font-size="11" font-weight="bold" fill="#FFFFFF">Dashboard</text>
+  <text x="40" y="148" font-size="11" fill="#CCCCCC">Antrean Pinjaman</text>
+  <text x="40" y="176" font-size="11" fill="#CCCCCC">Verifikasi KYC</text>
+  <text x="40" y="204" font-size="11" fill="#CCCCCC">Log Notifikasi</text>
+  <text x="35" y="478" font-size="10.5" fill="#93C5FD">User: Analis Kredit 1</text>
+
+  <!-- Header -->
+  <text x="200" y="72" font-size="15" font-weight="bold" fill="#222222">Ringkasan Portofolio &amp; Persetujuan Kredit</text>
+
+  <!-- KPI Boxes -->
+  <rect x="200" y="90" width="170" height="62" fill="#FFFFFF" stroke="#888888"/>
+  <text x="210" y="112" font-size="10" fill="#555555">Total Disalurkan</text>
+  <text x="210" y="136" font-size="14" font-weight="bold" fill="#222222">Rp 148.500.000</text>
+
+  <rect x="382" y="90" width="170" height="62" fill="#FFFFFF" stroke="#888888"/>
+  <text x="392" y="112" font-size="10" fill="#555555">Sisa Piutang Aktif</text>
+  <text x="392" y="136" font-size="14" font-weight="bold" fill="#2B579A">Rp 84.200.000</text>
+
+  <rect x="564" y="90" width="170" height="62" fill="#FFFDE7" stroke="#FBC02D"/>
+  <text x="574" y="112" font-size="10" fill="#666666">Menunggu Review</text>
+  <text x="574" y="136" font-size="14" font-weight="bold" fill="#F57F17">3 Pengajuan</text>
+
+  <rect x="746" y="90" width="174" height="62" fill="#FFEBEE" stroke="#E57373"/>
+  <text x="756" y="112" font-size="10" fill="#666666">Tunggakan (Overdue)</text>
+  <text x="756" y="136" font-size="14" font-weight="bold" fill="#C62828">1 Nasabah</text>
+
+  <!-- Left Table -->
+  <rect x="200" y="170" width="420" height="310" fill="#FFFFFF" stroke="#888888"/>
+  <text x="212" y="192" font-size="12" font-weight="bold" fill="#222222">Daftar Pengajuan &amp; Pinjaman</text>
+  <rect x="212" y="204" width="396" height="24" fill="#EEEEEE"/>
+  <text x="220" y="220" font-size="10" font-weight="bold" fill="#333333">Kode / Nasabah</text>
+  <text x="355" y="220" font-size="10" font-weight="bold" fill="#333333">Nominal</text>
+  <text x="465" y="220" font-size="10" font-weight="bold" fill="#333333">Status</text>
+  <text x="550" y="220" font-size="10" font-weight="bold" fill="#333333">Aksi</text>
+
+  <rect x="212" y="234" width="396" height="44" fill="#E8EEF7" stroke="#2B579A"/>
+  <text x="220" y="253" font-size="10.5" font-weight="bold" fill="#222222">LN-202612-0005</text>
+  <text x="220" y="269" font-size="9.5" fill="#555555">Nasabah 1</text>
+  <text x="355" y="258" font-size="10" fill="#222222">Rp 12.000.000</text>
+  <text x="465" y="258" font-size="10" font-weight="bold" fill="#F57F17">PENDING</text>
+  <text x="550" y="258" font-size="10" font-weight="bold" fill="#2B579A">Review</text>
+
+  <line x1="212" y1="286" x2="608" y2="286" stroke="#DDDDDD"/>
+  <text x="220" y="305" font-size="10.5" font-weight="bold" fill="#222222">LN-202612-0004</text>
+  <text x="220" y="321" font-size="9.5" fill="#555555">Nasabah 2</text>
+  <text x="355" y="310" font-size="10" fill="#222222">Rp 6.000.000</text>
+  <text x="465" y="310" font-size="10" font-weight="bold" fill="#2B579A">ACTIVE</text>
+  <text x="550" y="310" font-size="10" fill="#666666">Detail</text>
+
+  <line x1="212" y1="336" x2="608" y2="336" stroke="#DDDDDD"/>
+  <text x="220" y="355" font-size="10.5" font-weight="bold" fill="#222222">LN-202611-0001</text>
+  <text x="220" y="371" font-size="9.5" fill="#555555">Nasabah 3</text>
+  <text x="355" y="360" font-size="10" fill="#222222">Rp 4.000.000</text>
+  <text x="465" y="360" font-size="10" font-weight="bold" fill="#2E7D32">PAID_OFF</text>
+  <text x="550" y="360" font-size="10" fill="#666666">Detail</text>
+
+  <line x1="212" y1="386" x2="608" y2="386" stroke="#DDDDDD"/>
+  <text x="220" y="405" font-size="10.5" font-weight="bold" fill="#222222">LN-202612-0002</text>
+  <text x="220" y="421" font-size="9.5" fill="#555555">Nasabah 4</text>
+  <text x="355" y="410" font-size="10" fill="#222222">Rp 12.000.000</text>
+  <text x="465" y="410" font-size="10" font-weight="bold" fill="#C62828">REJECTED</text>
+  <text x="550" y="410" font-size="10" fill="#666666">Detail</text>
+
+  <!-- Right Panel: Review -->
+  <rect x="634" y="170" width="286" height="310" fill="#FFFFFF" stroke="#2B579A" stroke-width="1.5"/>
+  <text x="646" y="192" font-size="12" font-weight="bold" fill="#222222">Review: LN-202612-0005</text>
+  <text x="646" y="212" font-size="10" fill="#444444">Nasabah 1 | NIK: 3174••••••••8901</text>
+  <text x="646" y="228" font-size="10" fill="#444444">Email: nasabah1@mail.com</text>
+
+  <rect x="646" y="242" width="124" height="65" fill="#F5F5F5" stroke="#888888"/>
+  <text x="708" y="278" text-anchor="middle" font-size="10" fill="#333333">[ Foto KTP ]</text>
+
+  <rect x="782" y="242" width="124" height="65" fill="#F5F5F5" stroke="#888888"/>
+  <text x="844" y="278" text-anchor="middle" font-size="10" fill="#333333">[ Foto Selfie ]</text>
+
+  <text x="646" y="328" font-size="10" fill="#333333">Nominal: Rp 12.000.000 (12 Bln)</text>
+  <text x="646" y="344" font-size="10" fill="#333333">Rekening Tujuan: BCA •••• 7890</text>
+
+  <rect x="646" y="362" width="260" height="34" fill="#FFFFFF" stroke="#888888"/>
+  <text x="654" y="382" font-size="10" fill="#888888">Catatan analis / alasan penolakan...</text>
+
+  <rect x="646" y="416" width="124" height="36" fill="#2E7D32"/>
+  <text x="708" y="438" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#FFFFFF">Setujui</text>
+
+  <rect x="782" y="416" width="124" height="36" fill="#C62828"/>
+  <text x="844" y="438" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#FFFFFF">Tolak</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, sans-serif">
+  <rect width="920" height="440" fill="#FFFFFF"/>
+  <text x="460" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">Wireframe Login &amp; Registrasi</text>
+
+  <!-- Box 1: Login -->
+  <rect x="30" y="50" width="250" height="360" fill="#F9F9F9" stroke="#333333" stroke-width="1.5"/>
+  <rect x="30" y="50" width="250" height="34" fill="#2B579A"/>
+  <text x="155" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">1. Login</text>
+
+  <text x="50" y="110" font-size="11" fill="#333333">Email / No. HP</text>
+  <rect x="50" y="116" width="210" height="30" fill="#FFFFFF" stroke="#888888"/>
+  <text x="58" y="135" font-size="11" fill="#777777">nasabah1@mail.com</text>
+
+  <text x="50" y="168" font-size="11" fill="#333333">Password</text>
+  <rect x="50" y="174" width="210" height="30" fill="#FFFFFF" stroke="#888888"/>
+  <text x="58" y="193" font-size="11" fill="#777777">********</text>
+
+  <rect x="50" y="224" width="210" height="34" fill="#2B579A"/>
+  <text x="155" y="245" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Masuk</text>
+
+  <rect x="50" y="272" width="210" height="34" fill="#FFFFFF" stroke="#2B579A" stroke-width="1.5"/>
+  <text x="155" y="293" text-anchor="middle" font-size="11" font-weight="bold" fill="#2B579A">Login Biometrik (Jika Ada)</text>
+
+  <text x="155" y="345" text-anchor="middle" font-size="11" fill="#444444">Belum punya akun? Daftar</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="285" y1="230" x2="325" y2="230" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="325,225 335,230 325,235" fill="#333333"/>
+
+  <!-- Box 2: Register Step 1 -->
+  <rect x="335" y="50" width="250" height="360" fill="#F9F9F9" stroke="#333333" stroke-width="1.5"/>
+  <rect x="335" y="50" width="250" height="34" fill="#2B579A"/>
+  <text x="460" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">2. Register Step 1 (Data Diri)</text>
+
+  <text x="355" y="108" font-size="10.5" fill="#333333">Nama Lengkap</text>
+  <rect x="355" y="114" width="210" height="26" fill="#FFFFFF" stroke="#888888"/>
+
+  <text x="355" y="156" font-size="10.5" fill="#333333">Email</text>
+  <rect x="355" y="162" width="210" height="26" fill="#FFFFFF" stroke="#888888"/>
+
+  <text x="355" y="204" font-size="10.5" fill="#333333">Nomor Telepon</text>
+  <rect x="355" y="210" width="210" height="26" fill="#FFFFFF" stroke="#888888"/>
+
+  <text x="355" y="252" font-size="10.5" fill="#333333">NIK (16 Digit)</text>
+  <rect x="355" y="258" width="210" height="26" fill="#FFFFFF" stroke="#888888"/>
+
+  <text x="355" y="300" font-size="10.5" fill="#333333">Password</text>
+  <rect x="355" y="306" width="210" height="26" fill="#FFFFFF" stroke="#888888"/>
+
+  <rect x="355" y="352" width="210" height="34" fill="#2B579A"/>
+  <text x="460" y="373" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Lanjut</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="590" y1="230" x2="630" y2="230" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="630,225 640,230 630,235" fill="#333333"/>
+
+  <!-- Box 3: Register Step 2 -->
+  <rect x="640" y="50" width="250" height="360" fill="#F9F9F9" stroke="#333333" stroke-width="1.5"/>
+  <rect x="640" y="50" width="250" height="34" fill="#2B579A"/>
+  <text x="765" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">3. Register Step 2 (Upload)</text>
+
+  <text x="660" y="112" font-size="11" font-weight="bold" fill="#333333">Upload Foto KTP</text>
+  <rect x="660" y="120" width="210" height="80" fill="#FFFFFF" stroke="#888888" stroke-dasharray="4,4"/>
+  <text x="765" y="164" text-anchor="middle" font-size="11" fill="#666666">[ Pilih / Foto KTP ]</text>
+
+  <text x="660" y="224" font-size="11" font-weight="bold" fill="#333333">Upload Foto Selfie + KTP</text>
+  <rect x="660" y="232" width="210" height="80" fill="#FFFFFF" stroke="#888888" stroke-dasharray="4,4"/>
+  <text x="765" y="276" text-anchor="middle" font-size="11" fill="#666666">[ Ambil Foto Selfie ]</text>
+
+  <rect x="660" y="352" width="210" height="34" fill="#2E7D32"/>
+  <text x="765" y="373" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Daftar Sekarang</text>
+</svg>
